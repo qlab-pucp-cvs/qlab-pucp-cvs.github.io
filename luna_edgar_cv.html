@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>CV · Edgar Antonio Luna Salazar · Portafolio agrupado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+:root { --tinta:#10233f; --rosa:#dd024f; --crema:#ffffff; --crema2:#eef1f6; --tinte:#f5f7fa; --linea:#e3e7ee; --suave:#6a6f7c; --azul:#042354; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:88px; }
+body { margin:0; background:var(--crema); color:var(--tinta); font-family:"DM Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  font-size:15.5px; line-height:1.55; overflow-wrap:break-word; }
+a { color:inherit; }
+.nw { white-space:nowrap; }
+.serif { font-family:"Fraunces", Georgia, serif; }
+
+.marco { max-width:1180px; margin:0 auto; display:grid; grid-template-columns:310px 1fr; gap:56px; padding:44px 28px 60px; }
+.izq { position:sticky; top:100px; align-self:start; }
+@media (max-height:820px) { .izq { position:static; } }
+.foto { width:176px; height:176px; border-radius:50%; object-fit:cover; display:block; outline:2px solid var(--rosa); outline-offset:6px; margin:6px 0 26px 6px; }
+h1 { margin:0; font-family:"Fraunces", Georgia, serif; font-size:34px; line-height:1.05; font-weight:600; letter-spacing:-.01em; }
+.rol { margin:10px 0 0; color:var(--suave); }
+.rol b { color:var(--tinta); font-weight:500; }
+.botones { display:flex; flex-direction:column; gap:8px; margin:22px 0 26px; }
+.boton { display:flex; align-items:center; gap:10px; padding:10px 14px; border-radius:12px; background:#fff; border:1px solid var(--linea);
+  text-decoration:none; font-size:14px; transition:border-color .15s, color .15s; min-width:0; }
+.boton:hover { border-color:var(--rosa); color:var(--rosa); }
+.boton span { overflow-wrap:anywhere; }
+.ico { width:17px; height:17px; flex:none; }
+nav.indice { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.94); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--linea); }
+.indice-in { max-width:1180px; margin:0 auto; padding:0 28px; height:64px; display:flex; align-items:center; gap:28px; }
+.marca { margin-right:auto; font-family:"Fraunces", Georgia, serif; font-size:17px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+nav.indice a { height:64px; display:flex; align-items:center; gap:7px; text-decoration:none; font-size:14.5px; color:var(--suave);
+  border-bottom:2px solid transparent; white-space:nowrap; }
+nav.indice a i { font-style:normal; font-size:12px; color:var(--rosa); font-variant-numeric:tabular-nums; }
+nav.indice a:hover, nav.indice a.activo { color:var(--tinta); }
+nav.indice a.activo { border-bottom-color:var(--rosa); }
+
+.der section { padding-bottom:44px; margin-bottom:44px; border-bottom:1px solid var(--linea); }
+.der section:last-child { border-bottom:0; margin-bottom:0; }
+.num { display:block; font-size:12.5px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--rosa); margin-bottom:8px; }
+h2 { margin:0 0 22px; font-family:"Fraunces", Georgia, serif; font-size:36px; line-height:1.1; font-weight:600; letter-spacing:-.015em; }
+/* nombres de la universidad y del laboratorio: largos, van algo más chicos que los demás h2 */
+h2.inst, h2.qlab { font-size:28px; line-height:1.15; }
+.lead { margin:6px 0 0; text-align:justify; text-justify:inter-word; hyphens:manual; font-family:"Fraunces", Georgia, serif; font-size:21px; line-height:1.55; font-weight:400; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:20px; }
+.chip { padding:5px 14px; border-radius:999px; border:1px solid var(--tinta); font-size:13.5px; font-weight:500; }
+
+.curso { margin:0 0 6px; font-weight:700; font-size:16px; }
+.curso em { font-style:italic; }
+.curso:only-child { margin:0; }
+.item { background:#fff; border:1px solid var(--linea); border-radius:16px; padding:18px 20px; }
+.item + .item { margin-top:12px; }
+.personas { list-style:none; margin:10px 0 0; padding:0; display:grid; gap:10px; }
+.persona { font-size:14px; line-height:1.45; color:#3a4152; padding-left:12px; border-left:2px solid var(--linea); }
+.persona b { color:var(--tinta); }
+.sin-doc { margin:0; font-size:13px; color:var(--suave); }
+.sumilla { position:relative; display:inline; cursor:help; outline:none; text-decoration:underline dotted var(--rosa);
+  text-decoration-thickness:1.5px; text-underline-offset:5px; }
+.sumilla svg { width:15px; height:15px; margin-left:6px; vertical-align:-2px; color:var(--rosa); }
+.tip { position:absolute; left:0; top:calc(100% + 10px); z-index:30; width:420px; max-width:calc(100vw - 72px);
+  padding:12px 15px; border-radius:12px; background:var(--tinta); color:#fff; font-size:13.5px; line-height:1.5;
+  font-weight:400; font-style:normal; box-shadow:0 10px 28px rgba(16,35,63,.22);
+  opacity:0; visibility:hidden; transform:translateY(4px); transition:opacity .15s, transform .15s, visibility .15s; pointer-events:none; }
+.sumilla:hover .tip, .sumilla:focus .tip { opacity:1; visibility:visible; transform:none; }
+.sumilla:hover, .sumilla:focus { text-decoration-style:solid; }
+.aficiones { margin:0; padding:18px 20px 20px; border-radius:16px; background:var(--rosa); color:#fff; text-align:left; }
+.aficiones .num { color:#fff; opacity:.85; letter-spacing:.16em; font-size:11.5px; }
+.aficiones blockquote { font-size:19px; line-height:1.4; }
+.aficiones blockquote .q { color:#fff; }
+
+.barra { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin:-6px 0 18px; }
+.barra p { margin:0; color:var(--suave); font-size:14px; }
+.barra button { font:inherit; font-size:13.5px; padding:7px 14px; border-radius:999px; border:1px solid var(--tinta); background:transparent; color:var(--tinta); cursor:pointer; }
+.barra button:hover { background:var(--tinta); color:#fff; }
+.barra .acciones { display:none; }
+.js .barra .acciones { display:block; }
+details.programa { background:#fff; border:1px solid var(--linea); border-radius:18px; margin-bottom:12px; }
+details.programa > summary { list-style:none; cursor:pointer; display:grid; grid-template-columns:auto 1fr auto; gap:16px; align-items:center; padding:18px 20px; }
+details.programa > summary::-webkit-details-marker { display:none; }
+.periodo { min-width:62px; text-align:center; font-size:13px; font-weight:700; color:var(--rosa); border:1.5px solid var(--rosa); border-radius:999px; padding:3px 11px; white-space:nowrap; }
+.ptitulo { font-family:"Fraunces", Georgia, serif; font-size:20px; line-height:1.25; font-weight:600; }
+.ptitulo small { display:block; font-family:"DM Sans", sans-serif; font-size:13px; font-weight:500; color:var(--suave); margin-top:2px; }
+.flecha { width:30px; height:30px; border-radius:50%; background:var(--crema2); display:grid; place-items:center; transition:transform .2s; }
+details[open] .flecha { transform:rotate(180deg); }
+details.programa > summary.sin-periodo { grid-template-columns:1fr auto; }
+.cuerpo { padding:0 20px 18px; display:grid; gap:12px; }
+.cuerpo .item { background:var(--tinte); border-color:transparent; }
+.cuerpo .item + .item { margin-top:0; }
+
+.proy { background:var(--tinta); color:#fff; border-radius:22px; padding:30px 30px 26px; }
+.proy h3 { margin:0 0 20px; font-family:"Fraunces", Georgia, serif; font-size:24px; line-height:1.3; font-weight:500; font-style:italic; }
+.proy .persona { color:#cfd6e4; }
+.proy .persona b { color:#fff; }
+.proy .persona { border-left-color:var(--rosa); }
+.proy h3 a.tesis { color:inherit; text-decoration:underline dotted; text-decoration-thickness:1px; text-underline-offset:5px; transition:color .15s; }
+.proy h3 a.tesis:hover, .proy h3 a.tesis:focus-visible { color:#ff9cbf; text-decoration-style:solid; }
+.proy h3 a.tesis svg { width:.7em; height:.7em; margin-left:.25em; vertical-align:.05em; opacity:.75; }
+.proy .rolx { display:block; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#ff9cbf; margin-bottom:2px; }
+
+blockquote { margin:0; font-family:"Fraunces", Georgia, serif; font-size:28px; line-height:1.35; font-style:italic; font-weight:400; }
+blockquote .q { color:var(--rosa); font-weight:600; }
+.pie { margin:0; padding:0 20px 36px; text-align:center; font-size:12.5px; color:var(--suave); }
+
+@media (max-width:900px) {
+  body { padding-bottom:64px; }
+  .marco { grid-template-columns:1fr; gap:0; padding:28px 18px 40px; }
+  /* En el celular el sidebar se disuelve en la columna: sus piezas quedan arriba y las actividades pasan al final. */
+  .izq { position:static; text-align:center; display:contents; }
+  .izq > * { min-width:0; }
+  .der { order:1; margin-top:8px; min-width:0; }
+  .izq > aside { order:2; }
+  .foto { width:140px; height:140px; margin:6px auto 22px; }
+  .botones { flex-direction:row; justify-content:center; flex-wrap:wrap; }
+  html { scroll-padding-top:20px; }
+  nav.indice { position:fixed; top:auto; left:0; right:0; bottom:0; border:0; background:rgba(16,35,63,.96);
+    padding:6px 4px calc(6px + env(safe-area-inset-bottom)); overflow-x:auto; }
+  .indice-in { height:auto; padding:0; gap:0; justify-content:space-around; }
+  .marca { display:none; }
+  nav.indice a { height:auto; flex-direction:column; gap:0; border:0; padding:6px 8px; font-size:12.5px; color:#c3cbda; }
+  nav.indice a i { padding:0; color:#ff9cbf; font-size:11px; }
+  nav.indice a.activo { color:#fff; }
+  h2 { font-size:30px; }
+  h2.inst, h2.qlab { font-size:21px; line-height:1.1; }
+  .lead { font-size:18.5px; }
+  .der section { padding-bottom:34px; margin-bottom:34px; }
+  details.programa > summary { grid-template-columns:1fr auto; gap:8px 12px; padding:16px; }
+  details.programa > summary .periodo { grid-column:1 / -1; justify-self:start; }
+  .ptitulo { font-size:18px; }
+  .cuerpo { padding:0 12px 12px; }
+  .item { padding:14px 14px; }
+  .proy { padding:24px 20px 20px; }
+  blockquote { font-size:22px; }
+}
+@media print {
+  @page { size:A4; margin:12mm; }
+  body { background:#fff; font-size:8.8pt; padding:0; }
+  .marco { grid-template-columns:28% 1fr; gap:18pt; padding:0; }
+  .izq { position:static; }
+  .foto { width:90pt; height:90pt; }
+  .aficiones { padding:8pt 10pt; border-radius:8pt; }
+  .aficiones blockquote { font-size:10pt; }
+  .tip, .sumilla svg { display:none; }
+  .sumilla { text-decoration:none; }
+  h1 { font-size:18pt; }
+  nav.indice, .barra button, .flecha { display:none; }
+  h2 { font-size:15pt; margin-bottom:8pt; }
+  h2.inst, h2.qlab { font-size:12.5pt; }
+  .lead { font-size:10.5pt; }
+  .der section { padding-bottom:12pt; margin-bottom:12pt; }
+  .item { padding:5pt 8pt; border-radius:6pt; break-inside:avoid; }
+  .item + .item, .cuerpo { gap:4pt; margin-top:4pt; }
+  .curso { font-size:9pt; margin-bottom:2pt; }
+  .personas { gap:2pt; margin-top:2pt; }
+  .persona { padding-left:6pt; font-size:8pt; line-height:1.25; }
+  details.programa { border-radius:8pt; margin-bottom:6pt; }
+  details.programa > summary { padding:6pt 8pt; gap:8pt; }
+  .ptitulo { font-size:11pt; }
+  .cuerpo { padding:0 8pt 8pt; }
+  .num { margin-bottom:2pt; }
+  .chips { margin-top:6pt; }
+  .proy { padding:10pt 12pt; border-radius:8pt; }
+  .proy h3 { font-size:11pt; margin-bottom:6pt; }
+  .barra { display:none; }
+  blockquote { font-size:13pt; }
+  .pie { display:none; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+
+details.programa > summary.agrupado { grid-template-columns:1fr auto auto; }
+.anios-sum { font-size:13px; font-weight:500; color:var(--suave); white-space:nowrap; font-variant-numeric:tabular-nums; }
+.riel { position:relative; display:grid; gap:22px; }
+.riel::before { content:""; position:absolute; left:31px; top:6px; bottom:6px; width:1px; background:var(--linea); }
+.anio { display:grid; grid-template-columns:62px 1fr; gap:16px; align-items:start; scroll-margin-top:88px; }
+.anio-et { position:sticky; top:80px; z-index:1; background:#fff; }
+.anio-cursos { display:grid; gap:12px; min-width:0; }
+.persona { padding-left:0; border-left:0; }
+@media (max-width:900px) {
+  details.programa > summary.agrupado { grid-template-columns:1fr auto; }
+  details.programa > summary.agrupado .anios-sum { grid-column:1; grid-row:2; }
+  details.programa > summary.agrupado .flecha { grid-column:2; grid-row:1 / span 2; }
+  .riel::before { display:none; }
+  .anio { grid-template-columns:1fr; gap:10px; scroll-margin-top:20px; }
+  .anio-et { position:static; justify-self:start; }
+}
+@media print {
+  .riel { gap:6pt; }
+  .riel::before { left:16pt; }
+  .anio { grid-template-columns:32pt 1fr; gap:6pt; }
+  .anio-et { position:static; min-width:0; font-size:7.5pt; padding:1pt 4pt; }
+  .anio-cursos { gap:4pt; }
+}
+
+.izq { position:static; }
+.actividades { margin:0; }
+.actividades > .num { margin-bottom:12px; }
+.logros { margin-top:22px; }
+.act-lista { list-style:none; margin:0; padding:0; display:grid; gap:10px; text-align:left; }
+.act-pista { margin:-6px 0 12px; font-size:12.5px; color:var(--suave); }
+/* Cada tipo es un bloque cerrado: se ve el ícono y el tipo; al pasar el cursor (o tocarlo) se revela el detalle. */
+.act { position:relative; background:#fff; border:1px solid var(--linea); border-left:4px solid var(--rosa); border-radius:14px;
+  padding:11px 14px; cursor:default; outline:none; transition:border-color .15s, box-shadow .2s; }
+.act.abierto, html:not(.js) .act:focus-within { border-color:var(--rosa); box-shadow:0 6px 18px rgba(16,35,63,.08); }
+@media (hover:hover) { .act:hover:not(.tapa) { border-color:var(--rosa); box-shadow:0 6px 18px rgba(16,35,63,.08); } }
+.act:focus-visible { box-shadow:0 0 0 3px rgba(221,2,79,.25); }
+.act-cab { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.act-tipo { display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:700; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--rosa); }
+.act-tipo svg { width:18px; height:18px; flex:none; }
+.act-mas { flex:none; display:grid; place-items:center; width:22px; height:22px; border-radius:50%; background:var(--tinte);
+  color:var(--rosa); transition:transform .25s, background .15s; }
+.act-mas svg { width:13px; height:13px; }
+.act.abierto .act-mas, html:not(.js) .act:focus-within .act-mas { transform:rotate(180deg); background:#fde6ee; }
+@media (hover:hover) { .act:hover:not(.tapa) .act-mas { transform:rotate(180deg); background:#fde6ee; } }
+.act-cuerpo { display:grid; grid-template-rows:0fr; transition:grid-template-rows .28s ease; }
+.act.abierto .act-cuerpo, html:not(.js) .act:focus-within .act-cuerpo { grid-template-rows:1fr; }
+@media (hover:hover) { .act:hover:not(.tapa) .act-cuerpo { grid-template-rows:1fr; } }
+.act-in { overflow:hidden; min-height:0; }
+.act-item { padding:10px 0 2px; opacity:0; transform:translateY(-4px); transition:opacity .2s .05s, transform .2s .05s; }
+.act-item + .act-item { margin-top:8px; border-top:1px dashed var(--linea); }
+.act.abierto .act-item, html:not(.js) .act:focus-within .act-item { opacity:1; transform:none; }
+@media (hover:hover) { .act:hover:not(.tapa) .act-item { opacity:1; transform:none; } }
+.act-anio { display:inline-block; margin-bottom:4px; padding:1px 9px; border-radius:999px; background:var(--tinte); color:var(--tinta);
+  font-size:12px; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.act-item p { margin:0; font-size:14px; line-height:1.45; color:var(--tinta); }
+@media (prefers-reduced-motion:reduce) { .act-cuerpo, .act-item, .act-mas { transition:none; } }
+@media (max-width:900px) {
+  .act-lista { max-width:520px; margin:0 auto; }
+  .actividades > .num, .act-pista { text-align:center; }
+}
+@media print {
+  .act-pista, .act-mas { display:none; }
+  .act-lista { gap:4pt; }
+  .act { padding:4pt 6pt; border-radius:5pt; border-left-width:2pt; box-shadow:none; }
+  .act-cuerpo { grid-template-rows:1fr; }
+  .act-item { opacity:1; transform:none; padding-top:2pt; }
+  .act-item + .act-item { margin-top:2pt; }
+  .act-tipo { font-size:6.5pt; }
+  .act-tipo svg { width:8pt; height:8pt; }
+  .act-anio { font-size:6.5pt; padding:0 4pt; margin-bottom:1pt; }
+  .act-item p { font-size:7.8pt; line-height:1.35; }
+}
+
+a.perfil { color:inherit; text-decoration:none; border-bottom:1px dotted currentColor; }
+a.perfil:hover, a.perfil:focus-visible { color:#dd024f; border-bottom-style:solid; }
+a.perfil:hover b, a.perfil:focus-visible b { color:#dd024f; }
+.proy a.perfil:hover, .proy a.perfil:focus-visible, .proy a.perfil:hover b, .proy a.perfil:focus-visible b { color:#ff9cbf; }
+@media print { a.perfil { border-bottom:0; } }
+</style>
+</head>
+<body>
+<nav class="indice" aria-label="Secciones"><div class="indice-in">
+  <span class="marca">Edgar Antonio Luna Salazar</span>
+  <a href="#perfil"><i>01</i>Perfil</a>
+  <a href="#pregrado"><i>02</i>Pregrado</a>
+  <a href="#qlab"><i>03</i><span class="nw">Q-LAB</span></a>
+  <a href="#proyecto"><i>04</i>Proyecto</a>
+</div></nav>
+<div class="marco">
+  <div class="izq">
+    <img class="foto" src="data:image/jpeg;base64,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" alt="Foto de Edgar Antonio Luna Salazar" width="176" height="176">
+    <h1>Edgar Antonio<br>Luna Salazar</h1>
+    <p class="rol"><b>Practicante de Investigación</b><br>Ciencia Política y Gobierno<br>Cohorte <span class="nw">2026-1</span> · <span class="nw">Q-LAB</span> PUCP</p>
+    <div class="botones">
+      <a class="boton" href="mailto:luna.e@pucp.edu.pe"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>luna.e@pucp.edu.pe</span></a>
+      <a class="boton" href="https://www.linkedin.com/in/edgar-antonio-luna-salazar-701a74374/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg><span>LinkedIn</span></a>
+      <a class="boton" href="https://github.com/Edan0025" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>GitHub</span></a>
+    </div>
+    <aside class="actividades" aria-label="Actividades extracurriculares">
+      <span class="num">Actividades extracurriculares</span>
+      <p class="act-pista">Pasa el cursor o toca cada tipo para ver el detalle.</p>
+      <ul class="act-lista"><li class="act" tabindex="0" role="button" aria-expanded="false"><div class="act-cab"><span class="act-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"></path><path d="M4 4h13l-2.5 4L17 12H4"></path></svg>Liderazgo</span><span class="act-mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span></div><div class="act-cuerpo"><div class="act-in"><div class="act-item"><span class="act-anio">2024–2025</span><p>Presidente y director de Publicaciones, Asociación Civil Politai</p></div></div></div></li><li class="act" tabindex="0" role="button" aria-expanded="false"><div class="act-cab"><span class="act-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.3 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"></path></svg>Voluntariado</span><span class="act-mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span></div><div class="act-cuerpo"><div class="act-in"><div class="act-item"><span class="act-anio">2025</span><p>Voluntario, IDEA Internacional</p></div></div></div></li></ul>
+    </aside>
+    <aside class="actividades logros" aria-label="Logros">
+      <span class="num">Logros</span>
+      <ul class="act-lista"><li class="act" tabindex="0" role="button" aria-expanded="false"><div class="act-cab"><span class="act-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"></circle><path d="M8.2 13.4 7 22l5-3 5 3-1.2-8.6"></path></svg>Premio</span><span class="act-mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span></div><div class="act-cuerpo"><div class="act-in"><div class="act-item"><span class="act-anio">2025-2</span><p>Ganador del Fondo de Investigación para trabajo de campo fuera de Lima Metropolitana, PUCP</p></div></div></div></li><li class="act" tabindex="0" role="button" aria-expanded="false"><div class="act-cab"><span class="act-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"></path><path d="M6 12v5c3 2 9 2 12 0v-5"></path></svg>Beca</span><span class="act-mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span></div><div class="act-cuerpo"><div class="act-in"><div class="act-item"><span class="act-anio">2026</span><p>Becario de la São Paulo School of Advanced Science on Immigration, Environmental Violence and Colonialism</p></div><div class="act-item"><span class="act-anio">2020–2026</span><p>Becario de Beca 18, PRONABEC</p></div></div></div></li></ul>
+    </aside>
+  </div>
+
+  <main class="der">
+    <section id="perfil">
+      <span class="num">01 · Perfil académico–profesional</span>
+      <p class="lead">Egresado de Ciencia Política y Gobierno por la PUCP, con interés en la investigación aplicada, los métodos computacionales para las ciencias sociales y la generación de evidencia para las políticas públicas. Es practicante profesional del <span class="nw">Q-LAB,</span> donde dicta el Taller Introductorio de Python Aplicado a las Ciencias Sociales, ha sido asistente de docencia en el Winter School y la Diplomatura en Ciencia de Datos 2026 y apoya una investigación del Dr. Arturo Maldonado sobre afinidad demográfica y voto en América Latina. En el <span class="nw">Q-LAB</span> complementó su formación con los Winter School 2024 y 2026 y el Summer School 2026. Ganó el Fondo de Investigación para trabajo de campo fuera de Lima Metropolitana de la PUCP. Su tesis analiza los actores e intereses detrás de la aprobación de la Ley N.° 31973. Maneja Python, Stata y R.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Stata</span><span class="chip">R</span></div>
+    </section>
+
+    <section id="pregrado">
+      <span class="num">02 · Trayectoria formativa en pregrado</span>
+      <h2 class="inst">Pontificia Universidad Católica del Perú</h2>
+      <details class="programa" open><summary class="sin-periodo"><span class="ptitulo">Cursos cuantitativos obligatorios</span><span class="flecha" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cuerpo"><div class="item"><p class="curso"><span class="sumilla" tabindex="0" aria-describedby="sum9"><em>Estadística para el Análisis Político 1</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span class="tip" role="tooltip" id="sum9">Curso <span class="nw">teórico-práctico</span> sobre el uso de información estadística confiable para identificar problemas públicos, analizarlos con rigor y formular recomendaciones de política para el Estado, el sector privado y la sociedad civil.</span></span></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/arturo-maldonado-nicho" target="_blank" rel="noopener" title="Ver perfil de Arturo Maldonado"><b>Arturo Maldonado</b></a>, Doctor en Ciencia Política y Gobierno, <i>Vanderbilt University</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><span class="sumilla" tabindex="0" aria-describedby="sum10"><em>Estadística para el Análisis Político 2</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span class="tip" role="tooltip" id="sum10">Curso <span class="nw">teórico-práctico</span> de análisis cuantitativo multivariable para modelar la realidad social, económica y política. Trabaja la interpretación y presentación de resultados con lenguajes de programación de código abierto, a nivel intermedio, para formular recomendaciones de política.</span></span></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/jose-manuel-magallanes" target="_blank" rel="noopener" title="Ver perfil de José Manuel Magallanes"><b>José Manuel Magallanes</b></a>, Doctor en Ciencias Sociales Computacionales, <i>George Mason University</i>, EE.UU.</li></ul></div></div></details><details class="programa" open><summary class="sin-periodo"><span class="ptitulo">Cursos cuantitativos electivos</span><span class="flecha" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cuerpo"><div class="item"><p class="curso"><span class="sumilla" tabindex="0" aria-describedby="sum14"><em>Taller de Herramientas Cuantitativas para el Análisis Social 2</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span class="tip" role="tooltip" id="sum14">Taller de herramientas cuantitativas para sistematizar y analizar información en los procesos de investigación social.</span></span></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/jose-manuel-magallanes" target="_blank" rel="noopener" title="Ver perfil de José Manuel Magallanes"><b>José Manuel Magallanes</b></a>, Doctor en Ciencias Sociales Computacionales, <i>George Mason University</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><span class="sumilla" tabindex="0" aria-describedby="sum13"><em>Taller de Herramientas Cuantitativas para el Análisis Social 1</em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg><span class="tip" role="tooltip" id="sum13">Taller de contenido variable sobre herramientas de análisis cuantitativo vinculadas a las ciencias sociales. El objetivo de este taller es ofrecer a los y las estudiantes de la Facultad espacios para la adquisición y perfeccionamiento del uso de herramientas útiles para la sistematización y análisis de información cuantitativa en los procesos de investigación social</span></span></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/jose-incio-coronado" target="_blank" rel="noopener" title="Ver perfil de José Incio"><b>José Incio</b></a>, Doctor en <i>Political Science</i>, <i>University of Pittsburgh</i>, EE.UU.</li></ul></div></div></details>
+    </section>
+
+    <section id="qlab">
+      <span class="num">03 · Trayectoria formativa en los laboratorios de innovación</span>
+      <h2 class="qlab">Laboratorio de Inteligencia Artificial y Métodos Computacionales en Ciencias Sociales <span class="nw">(Q-LAB)</span></h2>
+      <div class="barra"><p>Toca cada programa para abrirlo o cerrarlo.</p>
+        <div class="acciones"><button type="button" id="abrir">Abrir todo</button> <button type="button" id="cerrar">Cerrar todo</button></div></div>
+      <details class="programa" open><summary class="agrupado"><span class="ptitulo"><i>Winter School</i></span><span class="anios-sum">2026 · 2024</span><span class="flecha" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cuerpo riel"><div class="anio" id="winter-school-2026"><span class="periodo anio-et">2026</span><div class="anio-cursos"><div class="item"><p class="curso"><em>Debiased Machine Learning</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.amilcarvelez.com/" target="_blank" rel="noopener" title="Ver perfil de Amílcar Vélez"><b>Amílcar Vélez</b></a>, Doctor en Economía, <i>Northwestern University</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Structural Econometrics in Labour Economics: Selection, Heterogeneity and Policy Evaluation</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://econ.umd.edu/facultyprofile/urzua/sergio" target="_blank" rel="noopener" title="Ver perfil de Sergio Urzua"><b>Sergio Urzua</b></a>, Doctor en Economía, <i>University of Chicago</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Assesing Ideological Stances and Biases in Generative LLMs</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.cla.purdue.edu/directory/profiles/joan-timoneda.html" target="_blank" rel="noopener" title="Ver perfil de Joan Timoneda"><b>Joan Timoneda</b></a>, Doctor en <i>Government and Politics</i>, <i>University of Maryland</i>, EE.UU.</li></ul></div></div></div><div class="anio" id="winter-school-2024"><span class="periodo anio-et">2024</span><div class="anio-cursos"><div class="item"><p class="curso"><em>Machine Learning &amp; Causal Inference for Social Science</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/tom%C3%A1s-rau-5313218/" target="_blank" rel="noopener" title="Ver perfil de Tomás Andrés Rau Binder"><b>Tomás Andrés Rau Binder</b></a>, Doctor en Economía, <i>University of California Berkeley</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Applied Data Science in Political Analysis</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/ernesto-calvo-villar" target="_blank" rel="noopener" title="Ver perfil de Ernesto Calvo"><b>Ernesto Calvo</b></a>, Doctor en <i>Political Science</i>, <i>Northwestern University</i>, EE.UU.</li></ul></div></div></div></div></details><details class="programa" open><summary class="agrupado"><span class="ptitulo"><i>Summer School</i></span><span class="anios-sum">2026</span><span class="flecha" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cuerpo riel"><div class="anio" id="summer-school-2026"><span class="periodo anio-et">2026</span><div class="anio-cursos"><div class="item"><p class="curso"><em>Fundamentos de Programación en Python para CCSS</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/csuehara/" target="_blank" rel="noopener" title="Ver perfil de Carla Solis"><b>Carla Solis</b></a>, Maestra en Análisis Computacional y Políticas Públicas, <i>University of Chicago</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Machine Learning para Ciencias Sociales</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/pavel-coronado-castellanos" target="_blank" rel="noopener" title="Ver perfil de Pavel Coronado"><b>Pavel Coronado</b></a>, Doctor en <i>Government and Politics</i>, <i>University of Maryland</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Fundamentos de Inferencia Causal</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/alfonso-rodriguez-saldarriaga-039189123/" target="_blank" rel="noopener" title="Ver perfil de Alfonso Rodriguez"><b>Alfonso Rodriguez</b></a>, Maestro en Economía Cuantitativa, <i>New York University</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Economía del Delito y Seguridad Pública: Herramientas para el Análisis y la Acción</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/cschmidtpadilla/" target="_blank" rel="noopener" title="Ver perfil de Carlos Schmidt-Padilla"><b>Carlos <span class="nw">Schmidt-Padilla</span></b></a>, Doctor en Ciencia Política, <i>University of California Berkeley</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Prompt Engineering usando <span class="nw">GPT-4</span></em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/alexander-quispe-37ab42173/" target="_blank" rel="noopener" title="Ver perfil de Alexander Quispe"><b>Alexander Quispe</b></a>, Maestro en <i>Quantitative Economics</i>, <i>Ludwig Maximilian University of Munich</i>, Alemania.</li></ul></div></div></div></div></details>
+    </section>
+
+    <section id="proyecto">
+      <span class="num">04 · Proyecto de investigación</span>
+      <div class="proy">
+        <h3>Ramas de Poder Ambiental: Actores e interés detrás de la aprobación de la ley N°31973</h3>
+        <div class="persona"><span class="rolx">Asesor</span><a class="perfil" href="https://www.pucp.edu.pe/profesor/jorge-aragon-trelles/" target="_blank" rel="noopener" title="Ver perfil de Jorge Aragón Trelles"><b>Jorge Aragón Trelles</b></a>, Doctor en Ciencia Política, <i>The University of Florida</i>, EE.UU.</div>
+      </div>
+    </section>
+  </main>
+</div>
+<p class="pie"><span class="nw">Q-LAB</span> PUCP · Practicantes de Investigación</p>
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var progs = document.querySelectorAll('details.programa');
+  var qlab = document.querySelectorAll('#qlab details.programa');
+  var abrir = document.getElementById('abrir'), cerrar = document.getElementById('cerrar');
+  if (abrir) abrir.addEventListener('click', function () { qlab.forEach(function (d) { d.open = true; }); });
+  if (cerrar) cerrar.addEventListener('click', function () { qlab.forEach(function (d) { d.open = false; }); });
+  window.addEventListener('beforeprint', function () { progs.forEach(function (d) { d.open = true; }); });
+  var enlaces = document.querySelectorAll('nav.indice a');
+  if (!('IntersectionObserver' in window)) return;
+  var obs = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      enlaces.forEach(function (a) { a.classList.toggle('activo', a.getAttribute('href') === '#' + e.target.id); });
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('.der section[id]').forEach(function (s) { obs.observe(s); });
+})();
+</script><script>
+(function () {
+  var conHover = window.matchMedia('(hover:hover)').matches;
+  document.querySelectorAll('.act').forEach(function (b) {
+    b.setAttribute('role', 'button'); b.setAttribute('aria-expanded', 'false');
+    function alternar() {
+      if (b.classList.contains('abierto')) { b.classList.remove('abierto'); b.classList.add('tapa'); }
+      else { b.classList.add('abierto'); b.classList.remove('tapa'); }
+      b.setAttribute('aria-expanded', b.classList.contains('abierto') ? 'true' : 'false');
+    }
+    b.addEventListener('click', alternar);
+    b.addEventListener('mouseleave', function () { b.classList.remove('tapa'); });
+    b.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alternar(); } });
+  });
+})();
+</script>
+</body>
+</html>
