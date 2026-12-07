@@ -251,6 +251,21 @@ a.perfil:hover, a.perfil:focus-visible { color:#dd024f; border-bottom-style:soli
 a.perfil:hover b, a.perfil:focus-visible b { color:#dd024f; }
 .proy a.perfil:hover, .proy a.perfil:focus-visible, .proy a.perfil:hover b, .proy a.perfil:focus-visible b { color:#ff9cbf; }
 @media print { a.perfil { border-bottom:0; } }
+/* proyectos de investigación realizados en el Q-LAB */
+.inv-lista { list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+.inv { background:#fff; border:1px solid var(--linea); border-left:3px solid var(--rosa); border-radius:16px; padding:18px 22px; }
+.inv .rolx { display:block; font-size:11.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--rosa); margin-bottom:4px; }
+.inv h3 { margin:0; font-family:"Fraunces", Georgia, serif; font-size:19px; line-height:1.35; font-weight:500; font-style:italic; }
+.inv .persona { margin-top:10px; }
+.inv .persona .rolx { display:inline; font-size:11px; color:var(--suave); margin:0 6px 0 0; }
+@media (max-width:900px) { .inv { padding:16px 18px; } .inv h3 { font-size:17px; } }
+@media print {
+  .inv-lista { gap:4pt; }
+  .inv { padding:6pt 9pt; border-radius:6pt; break-inside:avoid; }
+  .inv .rolx { font-size:6.5pt; margin-bottom:1pt; }
+  .inv h3 { font-size:9.5pt; }
+  .inv .persona { margin-top:2pt; }
+}
 </style>
 </head>
 <body>
@@ -259,7 +274,8 @@ a.perfil:hover b, a.perfil:focus-visible b { color:#dd024f; }
   <a href="#perfil"><i>01</i>Perfil</a>
   <a href="#pregrado"><i>02</i>Pregrado</a>
   <a href="#qlab"><i>03</i><span class="nw">Q-LAB</span></a>
-  <a href="#proyecto"><i>04</i>Proyecto</a>
+  <a href="#investigacion"><i>04</i>Investigación</a>
+  <a href="#proyecto"><i>05</i>Tesis</a>
 </div></nav>
 <div class="marco">
   <div class="izq">
@@ -303,8 +319,13 @@ a.perfil:hover b, a.perfil:focus-visible b { color:#dd024f; }
       <details class="programa" open><summary class="agrupado"><span class="ptitulo"><i>Winter School</i></span><span class="anios-sum">2026 · 2024</span><span class="flecha" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cuerpo riel"><div class="anio" id="winter-school-2026"><span class="periodo anio-et">2026</span><div class="anio-cursos"><div class="item"><p class="curso"><em>Debiased Machine Learning</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.amilcarvelez.com/" target="_blank" rel="noopener" title="Ver perfil de Amílcar Vélez"><b>Amílcar Vélez</b></a>, Doctor en Economía, <i>Northwestern University</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Structural Econometrics in Labour Economics: Selection, Heterogeneity and Policy Evaluation</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://econ.umd.edu/facultyprofile/urzua/sergio" target="_blank" rel="noopener" title="Ver perfil de Sergio Urzua"><b>Sergio Urzua</b></a>, Doctor en Economía, <i>University of Chicago</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Assesing Ideological Stances and Biases in Generative LLMs</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.cla.purdue.edu/directory/profiles/joan-timoneda.html" target="_blank" rel="noopener" title="Ver perfil de Joan Timoneda"><b>Joan Timoneda</b></a>, Doctor en <i>Government and Politics</i>, <i>University of Maryland</i>, EE.UU.</li></ul></div></div></div><div class="anio" id="winter-school-2024"><span class="periodo anio-et">2024</span><div class="anio-cursos"><div class="item"><p class="curso"><em>Machine Learning &amp; Causal Inference for Social Science</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/tom%C3%A1s-rau-5313218/" target="_blank" rel="noopener" title="Ver perfil de Tomás Andrés Rau Binder"><b>Tomás Andrés Rau Binder</b></a>, Doctor en Economía, <i>University of California Berkeley</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Applied Data Science in Political Analysis</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/ernesto-calvo-villar" target="_blank" rel="noopener" title="Ver perfil de Ernesto Calvo"><b>Ernesto Calvo</b></a>, Doctor en <i>Political Science</i>, <i>Northwestern University</i>, EE.UU.</li></ul></div></div></div></div></details><details class="programa" open><summary class="agrupado"><span class="ptitulo"><i>Summer School</i></span><span class="anios-sum">2026</span><span class="flecha" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cuerpo riel"><div class="anio" id="summer-school-2026"><span class="periodo anio-et">2026</span><div class="anio-cursos"><div class="item"><p class="curso"><em>Fundamentos de Programación en Python para CCSS</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/csuehara/" target="_blank" rel="noopener" title="Ver perfil de Carla Solis"><b>Carla Solis</b></a>, Maestra en Análisis Computacional y Políticas Públicas, <i>University of Chicago</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Machine Learning para Ciencias Sociales</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.pucp.edu.pe/profesor/pavel-coronado-castellanos" target="_blank" rel="noopener" title="Ver perfil de Pavel Coronado"><b>Pavel Coronado</b></a>, Doctor en <i>Government and Politics</i>, <i>University of Maryland</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Fundamentos de Inferencia Causal</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/alfonso-rodriguez-saldarriaga-039189123/" target="_blank" rel="noopener" title="Ver perfil de Alfonso Rodriguez"><b>Alfonso Rodriguez</b></a>, Maestro en Economía Cuantitativa, <i>New York University</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Economía del Delito y Seguridad Pública: Herramientas para el Análisis y la Acción</em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/cschmidtpadilla/" target="_blank" rel="noopener" title="Ver perfil de Carlos Schmidt-Padilla"><b>Carlos <span class="nw">Schmidt-Padilla</span></b></a>, Doctor en Ciencia Política, <i>University of California Berkeley</i>, EE.UU.</li></ul></div><div class="item"><p class="curso"><em>Prompt Engineering usando <span class="nw">GPT-4</span></em></p><ul class="personas"><li class="persona"><a class="perfil" href="https://www.linkedin.com/in/alexander-quispe-37ab42173/" target="_blank" rel="noopener" title="Ver perfil de Alexander Quispe"><b>Alexander Quispe</b></a>, Maestro en <i>Quantitative Economics</i>, <i>Ludwig Maximilian University of Munich</i>, Alemania.</li></ul></div></div></div></div></details>
     </section>
 
+    <section id="investigacion">
+      <span class="num">04 · Proyectos de investigación realizados en el <span class="nw">Q-LAB</span></span>
+      <ul class="inv-lista"><li class="inv"><span class="rolx">Asistente de investigación</span><h3>Who Looks Like Me? Demographic Affinity and Vote Choice in Latin American Presidential Elections</h3><div class="persona"><span class="rolx">Investigador principal</span><a class="perfil" href="https://www.pucp.edu.pe/profesor/arturo-maldonado-nicho" target="_blank" rel="noopener" title="Ver perfil de Arturo Maldonado"><b>Arturo Maldonado</b></a>, Doctor en Ciencia Política y Gobierno, <i>Vanderbilt University</i>, EE.UU.</div></li></ul>
+    </section>
+
     <section id="proyecto">
-      <span class="num">04 · Proyecto de investigación</span>
+      <span class="num">05 · Proyecto de tesis</span>
       <div class="proy">
         <h3>Ramas de Poder Ambiental: Actores e interés detrás de la aprobación de la ley N°31973</h3>
         <div class="persona"><span class="rolx">Asesor</span><a class="perfil" href="https://www.pucp.edu.pe/profesor/jorge-aragon-trelles/" target="_blank" rel="noopener" title="Ver perfil de Jorge Aragón Trelles"><b>Jorge Aragón Trelles</b></a>, Doctor en Ciencia Política, <i>The University of Florida</i>, EE.UU.</div>
